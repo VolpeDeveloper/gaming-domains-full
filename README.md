@@ -19,7 +19,6 @@ Utile per controllo parentale, scuole, biblioteche, uffici e reti ospiti.
 
 | File | Contenuto | Uso consigliato |
 |------|-----------|-----------------|
-| `gaming-domains.txt` | Lista curata a mano (~170 domini): Steam, Epic, Battle.net, Roblox, Twitch, Discord, casino... | Rete domestica, meno falsi positivi |
 | `gaming-domains-full.txt` | Lista completa (~35.000 domini): la curata + UT1 + altre liste pubbliche | Blocco massimo (scuole, uffici) |
 
 Formato: **un dominio per riga**, i commenti iniziano con `#`.
