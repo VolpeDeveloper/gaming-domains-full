@@ -31,23 +31,9 @@ Formato: **un dominio per riga**, i commenti iniziano con `#`.
 
 Il client chiede l'indirizzo di un sito al DNS di pfSense. Se il dominio è in lista, la risposta è `0.0.0.0` e il sito non si apre. Altrimenti la richiesta passa normalmente.
 
-## 🚀 Installazione su pfSense (pfBlockerNG-devel)
-
-1. Apri il file su GitHub, clicca **Raw** e copia l'URL.
-2. Vai in **Firewall → pfBlockerNG → DNSBL → DNSBL Groups → Add**.
-3. Imposta:
-   - **Name**: `Gaming`
-   - **Source Definitions**: Format `Domain`, URL = link Raw, State `ON`
-   - **List Action**: `Unbound`
-   - **Update Frequency**: `Once a day`
-4. **Save**, poi **Update → Force Reload**.
-5. Verifica con `nslookup poki.com` da un PC della rete: deve rispondere `0.0.0.0`.
++
 
 > 💡 In alternativa, pfBlockerNG-devel include già le categorie DNSBL del progetto UT1 (`Games`).
-
-### Pi-hole / AdGuard Home
-
-Aggiungi l'URL Raw come lista (*Adlists* in Pi-hole, *DNS blocklists* in AdGuard Home) e aggiorna.
 
 ## 🛡️ Evitare i bypass
 
