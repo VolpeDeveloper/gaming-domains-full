@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Gaming Blocklist per pfSense">
+  <rect x="1" y="1" width="1198" height="318" rx="28" fill="#F0EEE6" stroke="#E3DACC" stroke-width="2"/>
+  <!-- cerchio morbido dietro l'illustrazione -->
+  <circle cx="200" cy="160" r="112" fill="#E8DFCF"/>
+  <!-- gamepad a linea -->
+  <g fill="#FAF9F5" stroke="#141413" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M118 120 Q88 122 82 190 Q80 228 110 226 Q130 225 146 200 L254 200 Q270 225 290 226 Q320 228 318 190 Q312 122 282 120 Z"/>
+  </g>
+  <g stroke="#141413" stroke-width="5" stroke-linecap="round">
+    <path d="M138 156 H170 M154 140 V172"/>
+  </g>
+  <circle cx="246" cy="150" r="8" fill="#141413"/>
+  <circle cx="270" cy="170" r="8" fill="#141413"/>
+  <!-- divieto -->
+  <g>
+    <circle cx="270" cy="216" r="40" fill="#F0EEE6" stroke="#D97757" stroke-width="10"/>
+    <path d="M242 244 L298 188" stroke="#D97757" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="390" y="140" font-size="70" font-weight="500" fill="#141413" letter-spacing="-1">Gaming Blocklist</text>
+    <text x="392" y="190" font-size="28" fill="#6B6A63" font-style="italic">Blocca giochi online, portali browser e casino su pfSense.</text>
+  </g>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+    <rect x="392" y="225" width="196" height="42" rx="21" fill="#D97757"/>
+    <text x="490" y="252" fill="#FAF9F5">~35.000 domini</text>
+    <rect x="604" y="225" width="160" height="42" rx="21" fill="#FAF9F5" stroke="#D1C8B8" stroke-width="2"/>
+    <text x="684" y="252" fill="#141413">pfBlockerNG</text>
+    <rect x="780" y="225" width="130" height="42" rx="21" fill="#FAF9F5" stroke="#D1C8B8" stroke-width="2"/>
+    <text x="845" y="252" fill="#141413">Pi-hole</text>
+    <rect x="926" y="225" width="150" height="42" rx="21" fill="#FAF9F5" stroke="#D1C8B8" stroke-width="2"/>
+    <text x="1001" y="252" fill="#141413">AdGuard</text>
+  </g>
+</svg>

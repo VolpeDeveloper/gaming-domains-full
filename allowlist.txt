@@ -1,0 +1,10 @@
+# Domini da NON bloccare (uno per riga). Vengono tolti dalla lista completa.
+# Esempi di strumenti didattici:
+kahoot.it
+kahoot.com
+scratch.mit.edu
+code.org
+geogebra.org
+phet.colorado.edu
+khanacademy.org
+classroom.google.com
